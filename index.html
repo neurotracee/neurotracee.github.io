@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>neurotracee 开源工具 · PDF 隐私打码工具与自动滑屏器</title>
+<meta name="description" content="neurotracee 的两个免费开源工具：本地离线运行的 PDF 隐私打码工具，以及面向 Android 的自动滑屏器 AutoSwipe。全部本地处理，不联网、不上传文件。">
+<link rel="canonical" href="https://neurotracee.github.io/">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:title" content="neurotracee 开源工具">
+<meta property="og:description" content="本地离线的 PDF 隐私打码工具，与面向 Android 的自动滑屏器 AutoSwipe。免费开源，不联网、不上传文件。">
+<meta property="og:url" content="https://neurotracee.github.io/">
+<meta property="og:locale" content="zh_CN">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 108 108'%3E%3Crect width='108' height='108' rx='24' fill='%234F46E5'/%3E%3C/svg%3E">
+<style>
+:root{
+  --ink:#14161d;
+  --ink-2:#565b6b;
+  --line:#e6e8ef;
+  --bg:#f6f7fb;
+  --card:#ffffff;
+  --a1:#3b82f6;
+  --a2:#7c3aed;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{
+  background:var(--bg);
+  color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei UI","Microsoft YaHei","PingFang SC",sans-serif;
+  line-height:1.7;
+  -webkit-font-smoothing:antialiased;
+}
+main{max-width:760px;margin:0 auto;padding:64px 22px 72px}
+header{margin-bottom:40px}
+h1{
+  font-size:34px;
+  line-height:1.25;
+  letter-spacing:-.01em;
+  margin:0 0 14px;
+  background:linear-gradient(100deg,var(--a1),var(--a2));
+  -webkit-background-clip:text;
+  background-clip:text;
+  color:transparent;
+}
+.lead{margin:0;color:var(--ink-2);font-size:16px}
+.cards{display:grid;gap:18px}
+.card{
+  background:var(--card);
+  border:1px solid var(--line);
+  border-radius:16px;
+  padding:26px 24px 24px;
+}
+.ico{
+  width:44px;height:44px;border-radius:12px;
+  display:flex;align-items:center;justify-content:center;
+  background:linear-gradient(135deg,var(--a1),var(--a2));
+  margin-bottom:16px;
+}
+.ico svg{width:24px;height:24px;stroke:#fff;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+h2{font-size:20px;margin:0 0 8px;letter-spacing:-.01em}
+.card p{margin:0 0 10px;color:var(--ink-2);font-size:15px}
+.meta{margin:0 0 18px;font-size:13px;color:#8b90a0}
+.actions{display:flex;flex-wrap:wrap;gap:10px}
+.btn{
+  display:inline-block;
+  padding:9px 18px;
+  border-radius:10px;
+  font-size:14px;
+  font-weight:600;
+  text-decoration:none;
+  color:#fff;
+  background:linear-gradient(135deg,var(--a1),var(--a2));
+}
+.btn.ghost{
+  background:#fff;
+  color:var(--ink);
+  border:1px solid var(--line);
+}
+footer{
+  margin-top:44px;
+  padding-top:22px;
+  border-top:1px solid var(--line);
+  font-size:13px;
+  color:#8b90a0;
+}
+footer a{color:var(--ink-2);text-decoration:none;border-bottom:1px solid var(--line)}
+@media (max-width:520px){
+  main{padding:44px 18px 52px}
+  h1{font-size:26px}
+  .card{padding:22px 18px 20px}
+}
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>neurotracee 开源工具</h1>
+    <p class="lead">两个本地优先的小工具。不联网、不上传文件、免费开源。</p>
+  </header>
+
+  <section class="cards">
+    <article class="card">
+      <div class="ico" aria-hidden="true">
+        <svg viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg>
+      </div>
+      <h2>PDF 隐私打码工具</h2>
+      <p>在本地离线给 PDF 打马赛克，处理完的文件不离开你的设备。适合处理简历、合同、笔录这类不能外传的文档。</p>
+      <p class="meta">本地离线处理 · 低配电脑与手机可用 · 支持 Windows / Android / Linux</p>
+      <div class="actions">
+        <a class="btn" href="https://neurotracee.github.io/pdf-privacy-masker/">打开项目官网</a>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="ico" aria-hidden="true">
+        <svg viewBox="0 0 24 24"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M12 18h.01"/><path d="M10 7l4 3-4 3"/></svg>
+      </div>
+      <h2>自动滑屏器 AutoSwipe</h2>
+      <p>面向 Android 的自动翻页工具，通过系统无障碍服务模拟滑动，看长文、长图、长列表时不用一直用手指划。</p>
+      <p class="meta">Android 8.0 及以上 · 无障碍服务实现 · 轻量无广告</p>
+      <div class="actions">
+        <a class="btn" href="https://neurotracee.github.io/auto-swipe/">中文官网</a>
+        <a class="btn ghost" href="https://neurotracee.github.io/auto-swipe/en/">English</a>
+      </div>
+    </article>
+  </section>
+
+  <footer>
+    <p>源码托管在 GitHub：<a href="https://github.com/neurotracee">github.com/neurotracee</a></p>
+  </footer>
+</main>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "name": "neurotracee 开源工具",
+  "description": "两个本地优先的开源工具：PDF 隐私打码工具与自动滑屏器 AutoSwipe。",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "PDF 隐私打码工具",
+      "url": "https://neurotracee.github.io/pdf-privacy-masker/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "自动滑屏器 AutoSwipe",
+      "url": "https://neurotracee.github.io/auto-swipe/"
+    }
+  ]
+}
+</script>
+</body>
+</html>

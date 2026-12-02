@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  主机根首页（枢纽页）站点地图。
+  根站点只有这一个页面，单独成一个 urlset，由 sitemap.xml 索引汇总。
+  格式遵循 sitemaps.org 0.9。
+-->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://neurotracee.github.io/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+  </url>
+</urlset>
