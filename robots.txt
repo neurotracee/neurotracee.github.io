@@ -1,0 +1,56 @@
+# robots.txt — GitHub Pages 用户站点根目录（https://neurotracee.github.io/robots.txt）
+# 爬虫只读主机根的 robots.txt；两个子站点（/auto-swipe/、/pdf-privacy-masker/）的抓取规则由本文件统一声明。
+# 全部为公开介绍页，没有需要屏蔽的目录，所有爬虫一律放行。
+
+# ---- 国内搜索引擎 ----
+User-agent: Baiduspider
+Allow: /
+
+User-agent: Baiduspider-render
+Allow: /
+
+User-agent: Sogou web spider
+Allow: /
+
+User-agent: Sogou inst spider
+Allow: /
+
+User-agent: Sogou spider
+Allow: /
+
+User-agent: 360Spider
+Allow: /
+
+User-agent: HaosouSpider
+Allow: /
+
+User-agent: Bytespider
+Allow: /
+
+User-agent: YisouSpider
+Allow: /
+
+# ---- AI 助手与检索型爬虫 ----
+User-agent: DeepSeekBot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+# ---- 其他 ----
+User-agent: *
+Allow: /
+
+# 站点地图：先列根索引，再分别列两个子站点地图，便于站长平台直接提交
+Sitemap: https://neurotracee.github.io/sitemap.xml
+Sitemap: https://neurotracee.github.io/auto-swipe/sitemap.xml
+Sitemap: https://neurotracee.github.io/pdf-privacy-masker/sitemap.xml

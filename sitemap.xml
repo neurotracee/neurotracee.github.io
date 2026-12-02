@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  根站点地图索引（sitemap index）。格式遵循 sitemaps.org 0.9。
+  两个子站点各自维护自己的 urlset 站点地图；本索引只做汇总，不重复收录具体页面。
+  新增子站点时，在下面追加一条 <sitemap> 即可。
+-->
+<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <sitemap>
+    <loc>https://neurotracee.github.io/auto-swipe/sitemap.xml</loc>
+    <lastmod>2026-12-02</lastmod>
+  </sitemap>
+  <sitemap>
+    <loc>https://neurotracee.github.io/pdf-privacy-masker/sitemap.xml</loc>
+    <lastmod>2026-12-02</lastmod>
+  </sitemap>
+</sitemapindex>
