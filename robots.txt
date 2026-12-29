@@ -1,5 +1,5 @@
 # robots.txt — GitHub Pages 用户站点根目录（https://neurotracee.github.io/robots.txt）
-# 爬虫只读主机根的 robots.txt；两个子站点（/auto-swipe/、/pdf-privacy-masker/）的抓取规则由本文件统一声明。
+# 爬虫只读主机根的 robots.txt；三个子站点（/auto-swipe/、/pdf-privacy-masker/、/heart-health-public/）的抓取规则由本文件统一声明。
 # 全部为公开介绍页，没有需要屏蔽的目录，所有爬虫一律放行。
 
 # ---- 国内搜索引擎 ----
@@ -50,7 +50,8 @@ Allow: /
 User-agent: *
 Allow: /
 
-# 站点地图：先列根索引，再分别列两个子站点地图，便于站长平台直接提交
+# 站点地图：先列根索引，再分别列三个子站点地图，便于站长平台直接提交
 Sitemap: https://neurotracee.github.io/sitemap.xml
 Sitemap: https://neurotracee.github.io/auto-swipe/sitemap.xml
 Sitemap: https://neurotracee.github.io/pdf-privacy-masker/sitemap.xml
+Sitemap: https://neurotracee.github.io/heart-health-public/sitemap.xml
