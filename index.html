@@ -9,7 +9,7 @@
 <meta name="robots" content="index,follow">
 <meta property="og:type" content="website">
 <meta property="og:title" content="neurotracee 开源工具">
-<meta property="og:description" content="本地离线的 PDF 隐私打码工具、Android 自动滑屏器 AutoSwipe，以及一份用会动血管图讲清冠心病与心梗的公益科普页。免费开源，不联网、不上传文件。">
+<meta property="og:description" content="本地离线的 PDF 隐私打码工具、Android 自动滑屏器 AutoSwipe，以及一份用动效讲清冠心病与心梗的公益科普图。免费开源，不联网、不上传文件。">
 <meta property="og:url" content="https://neurotracee.github.io/">
 <meta property="og:locale" content="zh_CN">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 108 108'%3E%3Crect width='108' height='108' rx='24' fill='%234F46E5'/%3E%3C/svg%3E">
@@ -59,6 +59,8 @@ h1{
   margin-bottom:16px;
 }
 .ico svg{width:24px;height:24px;stroke:#fff;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.ico-img{background:none;box-shadow:none}
+.ico-img img,.ico-img svg{width:100%;height:100%;display:block;border-radius:12px}
 h2{font-size:20px;margin:0 0 8px;letter-spacing:-.01em}
 .card p{margin:0 0 10px;color:var(--ink-2);font-size:15px}
 .meta{margin:0 0 18px;font-size:13px;color:#8b90a0}
@@ -102,20 +104,20 @@ footer a{color:var(--ink-2);text-decoration:none;border-bottom:1px solid var(--l
 
   <section class="cards">
     <article class="card">
-      <div class="ico" aria-hidden="true">
-        <svg viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg>
+      <div class="ico ico-img" aria-hidden="true">
+        <img src="/pdf-privacy-masker/assets/app-icon.png" alt="">
       </div>
       <h2>PDF 隐私打码工具</h2>
       <p>在本地离线给 PDF 打马赛克，处理完的文件不离开你的设备。适合处理简历、合同、笔录这类不能外传的文档。</p>
-      <p class="meta">本地离线处理 · 低配电脑与手机可用 · 支持 Windows / Android / Linux</p>
+      <p class="meta">本地离线处理 · 低配电脑与手机可用 · 支持 Windows / Android / Linux / macOS</p>
       <div class="actions">
         <a class="btn" href="https://neurotracee.github.io/pdf-privacy-masker/">打开项目官网</a>
       </div>
     </article>
 
     <article class="card">
-      <div class="ico" aria-hidden="true">
-        <svg viewBox="0 0 24 24"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M12 18h.01"/><path d="M10 7l4 3-4 3"/></svg>
+      <div class="ico ico-img" aria-hidden="true">
+        <svg viewBox="0 0 108 108" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="as-ico-g" x1="6" y1="4" x2="102" y2="104" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#3B82F6"/><stop offset=".48" stop-color="#4F46E5"/><stop offset="1" stop-color="#7C3AED"/></linearGradient></defs><rect width="108" height="108" rx="24" fill="url(#as-ico-g)"/><g stroke="#fff" fill="none" stroke-linecap="round"><path d="M54 74 L54 38" stroke-width="8"/><path d="M41 51 L54 37.5 L67 51" stroke-width="8" stroke-linejoin="round"/><path d="M44 82 H64" stroke-width="3.6" opacity=".75"/></g></svg>
       </div>
       <h2>自动滑屏器 AutoSwipe</h2>
       <p>面向 Android 的自动翻页工具，通过系统无障碍服务模拟滑动，看长文、长图、长列表时不用一直用手指划。</p>
@@ -125,6 +127,7 @@ footer a{color:var(--ink-2);text-decoration:none;border-bottom:1px solid var(--l
         <a class="btn ghost" href="https://neurotracee.github.io/auto-swipe/en/">English</a>
       </div>
     </article>
+
     <article class="card">
       <div class="ico" aria-hidden="true">
         <svg viewBox="0 0 24 24"><path d="M12 21s-7.4-4.9-7.4-10.1A4.4 4.4 0 0 1 12 7.3a4.4 4.4 0 0 1 7.4 3.6C19.4 16.1 12 21 12 21z"/><path d="M6.6 12.4h2.9l1.4-2.6 1.9 5 1.4-2.4h2.9"/></svg>
